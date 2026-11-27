@@ -1,0 +1,9 @@
+*.class
+out/
+target/
+.idea/
+*.iml
+*.wav
+*.mp3
+src/modules/
+dependencies/
